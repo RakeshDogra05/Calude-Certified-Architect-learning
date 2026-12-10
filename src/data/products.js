@@ -1,0 +1,42 @@
+export const PRODUCTS = [
+  {
+    id: 'rice',
+    name: 'Rice',
+    emoji: '🌾',
+    description: 'Premium long-grain rice, a staple for everyday meals.',
+    price: 60,
+    unit: 'per kg',
+  },
+  {
+    id: 'urad-daal',
+    name: 'Urad Daal',
+    emoji: '🫘',
+    description: 'Whole black gram lentils, rich in protein and fiber.',
+    price: 140,
+    unit: 'per kg',
+  },
+  {
+    id: 'suji',
+    name: 'Suji',
+    emoji: '🌽',
+    description: 'Fine semolina wheat, perfect for upma and halwa.',
+    price: 45,
+    unit: 'per kg',
+  },
+  {
+    id: 'peas',
+    name: 'Peas',
+    emoji: '🟢',
+    description: 'Fresh green peas, packed with vitamins and taste.',
+    price: 80,
+    unit: 'per kg',
+  },
+  {
+    id: 'kaju',
+    name: 'Kaju',
+    emoji: '🥜',
+    description: 'Premium whole cashew nuts, crunchy and delicious.',
+    price: 750,
+    unit: 'per kg',
+  },
+];
