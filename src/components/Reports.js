@@ -16,7 +16,7 @@ export default function Reports() {
       <h1>Reports</h1>
       <section className="report-card" aria-labelledby="revenue-title">
         <h2 id="revenue-title" className="report-title">
-          Revenue by product 1
+          Revenue by product
         </h2>
         <ul className="bar-chart">
           {REVENUE.map((row) => (
