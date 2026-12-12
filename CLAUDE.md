@@ -2,6 +2,11 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+
+# Project
+
+This is a React.js application
+
 ## Commands
 
 Create React App (react-scripts 5) project; there is no separate lint script — ESLint runs via CRA (`react-app` + `react-app/jest` config in `package.json`).

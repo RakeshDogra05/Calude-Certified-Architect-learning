@@ -5,6 +5,7 @@ import Login from './components/Login';
 import Layout from './components/Layout';
 import Home from './components/Home';
 import Products from './components/Products';
+import Reports from './components/Reports';
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
           >
             <Route index element={<Home />} />
             <Route path="product" element={<Products />} />
+            <Route path="reports" element={<Reports />} />
           </Route>
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

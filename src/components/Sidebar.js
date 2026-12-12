@@ -7,7 +7,7 @@ const MENU_ITEMS = [
   { label: 'Product', path: '/product' },
   { label: 'Profile' },
   { label: 'Settings' },
-  { label: 'Reports' },
+  { label: 'Reports', path: '/reports' },
 ];
 
 export default function Sidebar() {
